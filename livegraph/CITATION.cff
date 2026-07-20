@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the LiveGraph manuscript."
+title: "LiveGraph: Graph-State Export and a Matched Graph-vs-Linear Benchmark"
+type: software
+authors:
+  - family-names: Park
+    given-names: Namyong
+    affiliation: Platmusic Inc.
+    email: ceo@flatmusic.net
+date-released: 2026-07-18
+license: Apache-2.0

@@ -1,0 +1,4 @@
+# Keep inference isolated from the training environment.
+vllm==0.24.0
+transformers==5.13.0
+tokenizers==0.22.2

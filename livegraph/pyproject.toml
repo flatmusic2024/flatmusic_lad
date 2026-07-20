@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "livegraph-research"
+version = "0.1.0"
+description = "Reproducibility code for the LiveGraph matched graph-vs-linear benchmark"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+authors = [{ name = "Namyong Park", email = "ceo@flatmusic.net" }]
+dependencies = [
+  "matplotlib==3.10.8",
+  "numpy==2.3.5",
+  "tokenizers==0.22.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.1.1"]
+training = [
+  "accelerate==1.14.0",
+  "datasets==5.0.0",
+  "deepspeed==0.19.2",
+  "peft==0.19.1",
+  "torch==2.11.0",
+  "transformers==5.13.0",
+  "trl==1.8.0",
+]
+
+[tool.setuptools]
+py-modules = ["build_benchmark_v3", "verifier"]
+
+[tool.pytest.ini_options]
+testpaths = [".", "scripts"]
+python_files = ["test_*.py"]
+addopts = "-ra"
